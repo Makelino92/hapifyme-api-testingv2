@@ -1,0 +1,113 @@
+{
+  "info": {
+    "_postman_id": "6a017479-40dd-40a3-b8ae-3b7bf2c77e9f",
+    "name": "HapifyMe API Testing",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "55114574",
+    "_collection_link": "https://go.postman.co/collection/55114574-6a017479-40dd-40a3-b8ae-3b7bf2c77e9f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Login API",
+      "protocolProfileBehavior": {
+        "followRedirects": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\": \"calin_test\",\r\n    \"password\": \"Password123!\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://apps.qualiadept.eu/hapifyme/api/user/login.php",
+          "protocol": "https",
+          "host": [
+            "apps",
+            "qualiadept",
+            "eu"
+          ],
+          "path": [
+            "hapifyme",
+            "api",
+            "user",
+            "login.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\": \"tester_nou_bucuresti@test.com\",\r\n    \"password\": \"Password123!\",\r\n    \"first_name\": \"Calin\",\r\n    \"last_name\": \"Test\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "https://apps.qualiadept.eu/hapifyme/api/user/register.php",
+          "protocol": "https",
+          "host": [
+            "apps",
+            "qualiadept",
+            "eu"
+          ],
+          "path": [
+            "hapifyme",
+            "api",
+            "user",
+            "register.php"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Confirm Email",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://apps.qualiadept.eu/hapifyme/api/user/confirm_email.php?token=9b4bd39a5822dca8c76e873aa613a764&api_key=b4dc4871fe2d4d815f3b66a79f3225738b64d39c02776f584a9c7b55505cd4",
+          "protocol": "https",
+          "host": [
+            "apps",
+            "qualiadept",
+            "eu"
+          ],
+          "path": [
+            "hapifyme",
+            "api",
+            "user",
+            "confirm_email.php"
+          ],
+          "query": [
+            {
+              "key": "token",
+              "value": "9b4bd39a5822dca8c76e873aa613a764",
+              "type": "text"
+            },
+            {
+              "key": "api_key",
+              "value": "b4dc4871fe2d4d815f3b66a79f3225738b64d39c02776f584a9c7b55505cd4",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
